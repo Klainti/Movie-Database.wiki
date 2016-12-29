@@ -11,7 +11,7 @@
     2. ![Run command](http://imgur.com/1QLZqbf) 
     3. Done with creation of database!
 
-#Add a server to pdAdmin
+#Add a server to pgAdmin
     1. Start->Search for pgAdmin -> Run it
     2. In pgAdmin window select File->Add server...
     3. ![Add Name and Host](http://imgur.com/1QLZqbf)
