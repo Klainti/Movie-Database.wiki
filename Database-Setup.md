@@ -17,7 +17,7 @@
     3. ![Add Name and Host](http://imgur.com/1QLZqbf)
     4. ![till now you should something like that](http://imgur.com/36UrxEz)
 
-#Time to craete tables!
+#Time to create tables!
     1. Expand localhost->Databases->Select movie_database->Right click->Create script
     2. You just open SQLeditor,so open create_table_query.sql from our repo
     3. ![Execute](http://imgur.com/6AM92ej)
