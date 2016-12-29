@@ -1,4 +1,4 @@
-**Welcome to the Movie-Database wiki!**
+                                         **Welcome to the Movie-Database wiki!**
 
 #Install PostgreSQL:
     1. [Download from here](https://www.bigsql.org/postgresql/installers.jsp)
