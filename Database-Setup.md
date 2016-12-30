@@ -1,7 +1,7 @@
                                   **Welcome to the wiki for our Movie-Database**
 
 #Install PostgreSQL:
-    1. **Download from here** : (https://www.bigsql.org/postgresql/installers.jsp)
+    1. **Download from here** : [Download PostgreSQL HERE](https://www.bigsql.org/postgresql/installers.jsp)
     2. Run the PostgreSQL application
     3. Keep pressing "Next" in the wizard, till you see this:
 ![http://i.imgur.com/1QLZqbf.jpg](http://i.imgur.com/1QLZqbf.jpg)
