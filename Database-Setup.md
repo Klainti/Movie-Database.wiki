@@ -6,45 +6,39 @@
     3. Keep pressing "Next" in the wizard, till you see this:
 ![http://i.imgur.com/1QLZqbf.jpg](http://i.imgur.com/1QLZqbf.jpg)
 
-#Create 'movie_database'!
+#Create movie_database!
     1. Start->Search for "PSQL"
-    2. ![Run command]  "Put image 2 here"
+    2. ![Run command]  "http://imgur.com/qOY0fbE"
     3. You just created a database!Done!
 
 #Add a server to pgAdmin
-    1. Start->Search for "pgAdmin" -> Run 
+    1. Start->Search for pgAdmin -> Run it
     2. In pgAdmin window select File->Add server...
-    3. ![Add Name and Host] "put image 3 here"
-    4. ![till now you should something like that]
-![http://i.imgur.com/N0eSxIm.jpg](http://i.imgur.com/N0eSxIm.jpg)
-
+    3. ![Add Name and Host] "http://imgur.com/5DZ8fnQ"
+    4. ![till now you should something like that](http://imgur.com/36UrxEz)
 
 #Time to create tables!
     1. Expand localhost->Databases->Select movie_database->Right click->Create script
     2. You just open SQLeditor,so open create_table_query.sql from our repo
-    3. ![Execute]
-![http://i.imgur.com/6AM92ej.jpg](http://i.imgur.com/6AM92ej.jpg)
+    3. ![Execute](http://imgur.com/6AM92ej)
     4. Start to believe in God if execution worked properly.
 
-
 #ODBC driver coming bitchezz
-`Just for clarification:
- System DSN--->all users in same machine
- File DSN ---> ΑΝΥΟΝΕ who has this file (we use FILE DSN)
+`Just for clarification: System DSN---> ALL existing users ,File DSN ---> ΑΝΥΟΝΕ who has the file!`
 
- ## How to create a File DSN:
+ ## For System DSN Steps 1,2 and for File DSN steps 1 (only installation) , 3 , 4
 
     1. [Follow this guide for install and create System DSN](https://astuntech.atlassian.net/wiki/display/ISHAREHELP/Connect+Microsoft+Access+to+PostgreSQL)
-    2. ![Jump to Fle DSN](http://imgur.com/6AM92ej)
-    3. If movie_data_source does not appear, create one or take our (.dsn) file from the repo.
-    ( Optional (step 4):if for some reason you want to create a System DSN, you can use the following settings:
-           Data Source: use an appropriate name
+    2.     Data Source: use an appropriate name
            Database: movie_database
            Server: localhost
            User Name: postgres
            SSL Mode: disable
            Port: 5432
-           (Just like when you register a server from pgAdmin!) )
+           Just like when you register a server from pgAdmin!
+
+    3. ![Jump to Fle DSN](http://imgur.com/6AM92ej)
+    4. If movie_data_source not appear create one or take our .dsn from repo.
 
 #Access baby!
 
