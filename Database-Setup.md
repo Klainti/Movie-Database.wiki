@@ -70,5 +70,5 @@ our PostgreSQL code and Microsoft Access.
 
     4. ![Done ?]
 
-![http://imgur.com/1WPXiig](http://imgur.com/1WPXiig)
+![http://i.imgur.com/1WPXiig.jpg](http://i.imgur.com/1WPXiig.jpg)
 
