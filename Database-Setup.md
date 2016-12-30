@@ -61,6 +61,8 @@ our PostgreSQL code and Microsoft Access.
        after the creation, go to External Data->ODBC Server
     3. ![Are you here with me ?]
 ![http://i.imgur.com/ivMCrhm.jpg](http://i.imgur.com/ivMCrhm.jpg)
+
     4. ![Done ?]
+
 ![http://i.imgur.com/uHqDwJg.jpg](http://i.imgur.com/uHqDwJg.jpg)
 
