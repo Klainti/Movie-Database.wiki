@@ -4,7 +4,7 @@
     1. [Download from here](https://www.bigsql.org/postgresql/installers.jsp)
     2. Run the PostgreSQL application
     3. Its time for the Next button :), till this option appear! 
-        ![](http://imgur.com/1QLZqbf)
+        ![](http://imgur.com/1QLZqbf) ![](http://i.imgur.com/1QLZqbf.jpg)
 
 #Create movie_database!
     1. Start->Search for PSQL
