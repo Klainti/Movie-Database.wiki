@@ -40,6 +40,7 @@ our PostgreSQL code and Microsoft Access.
 
     1. [Follow this guide to install and create System DSN]
 (https://astuntech.atlassian.net/wiki/display/ISHAREHELP/Connect+Microsoft+Access+to+PostgreSQL)
+
     2. ![Jump to File DSN]
 ![http://i.imgur.com/6AM92ej.jpg](http://i.imgur.com/6AM92ej.jpg)
 
@@ -55,8 +56,11 @@ our PostgreSQL code and Microsoft Access.
 
 #Microsoft Access
 
-    1. Use (.accdb) Microsoft Access files from the repo or create new accdb(blank database) files on your own!
-    2. For new files , you need to link it with data source so after the creation go to External Data->ODBC Server
-    3. ![Are you here with me ?](http://imgur.com/ivMCrhm)
-    4. ![Done ?](http://imgur.com/uHqDwJg)
+    1. Use (.accdb) Microsoft Access files from the repo or create new .accdb(blank database) files on your own!
+    2. For new files , you need to link them with the data source so:
+       after the creation, go to External Data->ODBC Server
+    3. ![Are you here with me ?]
+![http://i.imgur.com/ivMCrhm.jpg](http://i.imgur.com/ivMCrhm.jpg)
+    4. ![Done ?]
+![http://i.imgur.com/uHqDwJg.jpg](http://i.imgur.com/uHqDwJg.jpg)
 
