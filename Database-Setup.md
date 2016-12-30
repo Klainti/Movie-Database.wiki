@@ -5,6 +5,7 @@
     2. Run the PostgreSQL application
     3. Its time for the Next button :), till this option appear! 
         ![](http://imgur.com/1QLZqbf) ![](http://i.imgur.com/1QLZqbf.jpg)
+<blockquote class="imgur-embed-pub" lang="en" data-id="1QLZqbf"><a href="//imgur.com/1QLZqbf"></a></blockquote><script async src="//s.imgur.com/min/embed.js" charset="utf-8"></script>
 
 #Create movie_database!
     1. Start->Search for PSQL
