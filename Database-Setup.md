@@ -4,11 +4,11 @@
  
 1.  [Download PostgreSQL](https://www.bigsql.org/postgresql/installers.jsp)
 
-1.  Run the PostgreSQL application
+2.  Run the PostgreSQL application
 
-1.  Keep pressing "Next" in the wizard, till you see this:
+3.  Keep pressing "Next" in the wizard, till you see this:
 
-1. ![http://i.imgur.com/1QLZqbf.jpg](http://i.imgur.com/1QLZqbf.jpg)
+ ![http://i.imgur.com/1QLZqbf.jpg](http://i.imgur.com/1QLZqbf.jpg)
 
 #Create movie_database!
     1. Start->Search for "PSQL"
