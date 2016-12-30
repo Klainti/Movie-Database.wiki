@@ -23,7 +23,7 @@
 ![http://i.imgur.com/N0eSxIm.jpg](http://i.imgur.com/N0eSxIm.jpg)
 
 #Time to create the tables!
-    1. Expand _localhost->Databases->Select movie_database->Right click->Create script_
+    1. Expand localhost->Databases->Select movie_database->Right click->Create script
     2. You just open SQLeditor,so open create_table_query.sql from our repo
     3. ![Execute]
 ![http://i.imgur.com/6AM92ej.jpg](http://i.imgur.com/6AM92ej.jpg)
@@ -31,17 +31,19 @@
 
 #ODBC Driver
 An ODBC Driver is something like a pre-agreed set of functions that makes the linking between 
-our PostgreSQL code and Microsoft Acess.
+our PostgreSQL code and Microsoft Access.
+
 `Just for clarification: System DSN---> for all users in the same machine
                          File DSN ---> for *anyone* that has the (.dsn) file
 
- ## For System DSN Steps 1,2 and for File DSN steps 1 (only installation) , 3 , 4
+ ## Steps to create a File DSN:
 
-    1. [Follow this guide to install and create System DSN](https://astuntech.atlassian.net/wiki/display/ISHAREHELP/Connect+Microsoft+Access+to+PostgreSQL)
-    2.     
+    1. [Follow this guide to install and create System DSN]
+(https://astuntech.atlassian.net/wiki/display/ISHAREHELP/Connect+Microsoft+Access+to+PostgreSQL)
+    2. ![Jump to File DSN]
+![http://i.imgur.com/6AM92ej.jpg](http://i.imgur.com/6AM92ej.jpg)
 
-    3. ![Jump to Fle DSN](http://imgur.com/6AM92ej)
-    4. If movie_data_source not appear create one or take our .dsn from repo
+    3. If movie_data_source does not appear, create one or take our (.dsn) file from the repo
     OPTIONAL: If you want to create a SYSTEM DSN, you can use the following settings:
            Data Source: use an appropriate name
            Database: movie_database
