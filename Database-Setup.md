@@ -11,11 +11,13 @@
  ![http://i.imgur.com/1QLZqbf.jpg](http://i.imgur.com/1QLZqbf.jpg)
 
 #Create movie_database!
-    1. Start->Search for "PSQL"
-    2. ![Run command] 
- ![http://i.imgur.com/qOY0fbE.png](http://i.imgur.com/qOY0fbE.png)
+4.  Start->Search for _PSQL_
 
-    3. You just created a database!Done!
+5.  Run the following command:
+
+   ![http://i.imgur.com/qOY0fbE.png](http://i.imgur.com/qOY0fbE.png)
+
+6.   You just created a database!Done!
 
 #Add a server to pgAdmin
     1. Start->Search for pgAdmin -> Run it
