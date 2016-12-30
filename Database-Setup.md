@@ -1,14 +1,17 @@
                                   **Welcome to the Movie-Database wiki!**
 
 #Install PostgreSQL:
-    1. [_Download from here_](https://www.bigsql.org/postgresql/installers.jsp)
+    1. **Download from here** : (https://www.bigsql.org/postgresql/installers.jsp)
     2. Run the PostgreSQL application
-    3. Keep pressing __"Next"__ in the wizard, till you see this:
+    3. Keep pressing "Next" in the wizard, till you see this:
 ![http://i.imgur.com/1QLZqbf.jpg](http://i.imgur.com/1QLZqbf.jpg)
+
 #Create movie_database!
-    1. Start->Search for PSQL
-    2. ![Run command](http://imgur.com/1QLZqbf) 
-    3. Done with creation of database!
+    1. Start->Search for "PSQL"
+    2. ![Run command] 
+![http://i.imgur.com/1QLZqbf.jpg](http://i.imgur.com/1QLZqbf.jpg)
+
+    3. You just created a database!Done!
 
 #Add a server to pgAdmin
     1. Start->Search for pgAdmin -> Run it
