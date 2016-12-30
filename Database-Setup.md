@@ -2,22 +2,22 @@
 
 #Install PostgreSQL:
  
-1.  [Download PostgreSQL](https://www.bigsql.org/postgresql/installers.jsp)
+*   [Download PostgreSQL](https://www.bigsql.org/postgresql/installers.jsp)
 
-2.  Run the PostgreSQL application
+*   Run the PostgreSQL application
 
-3.  Keep pressing "Next" in the wizard, till you see this:
+*   Keep pressing "Next" in the wizard, till you see this:
 
  ![http://i.imgur.com/1QLZqbf.jpg](http://i.imgur.com/1QLZqbf.jpg)
 
 #Create movie_database!
-4.  Start->Search for _PSQL_
+ *  Start->Search for _PSQL_
 
-5.  Run the following command:
+*   Run the following command:
 
-   ![http://i.imgur.com/qOY0fbE.png](http://i.imgur.com/qOY0fbE.png)
+  ![http://i.imgur.com/qOY0fbE.png](http://i.imgur.com/qOY0fbE.png)
 
-6.   You just created a database!Done!
+*    You just created a database!Done!
 
 #Add a server to pgAdmin
     1. Start->Search for pgAdmin -> Run it
