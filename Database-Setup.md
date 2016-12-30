@@ -1,4 +1,4 @@
-                                  **Welcome to the Movie-Database wiki!**
+                                  **Welcome to the wiki for our Movie-Database**
 
 #Install PostgreSQL:
     1. **Download from here** : (https://www.bigsql.org/postgresql/installers.jsp)
@@ -8,15 +8,13 @@
 
 #Create movie_database!
     1. Start->Search for "PSQL"
-    2. ![Run command] 
-![http://i.imgur.com/1QLZqbf.jpg](http://i.imgur.com/1QLZqbf.jpg)
-
+    2. ![Run command]  "Put image 2 here"
     3. You just created a database!Done!
 
 #Add a server to pgAdmin
     1. Start->Search for pgAdmin -> Run it
     2. In pgAdmin window select File->Add server...
-    3. ![Add Name and Host](http://imgur.com/1QLZqbf)
+    3. ![Add Name and Host] "put image 3 here"
     4. ![till now you should something like that](http://imgur.com/36UrxEz)
 
 #Time to create tables!
