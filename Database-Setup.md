@@ -75,10 +75,10 @@ our PostgreSQL code and Microsoft Access.
     1. Use (.accdb) Microsoft Access files from the repo or create new .accdb(blank database) files on your own!
     2. For new files , you need to link them with the data source so:
        after the creation, go to External Data->ODBC Server
-    3. ![Are you here with me ?]
+    3. ![Choose the 2nd option]
 ![http://i.imgur.com/ivMCrhm.jpg](http://i.imgur.com/ivMCrhm.jpg)
 
-    4. ![Done ?]
+    4. ![Link it with the (.dsn) Data Source File DSN from above and you are done!]
 
 ![http://i.imgur.com/1WPXiig.jpg](http://i.imgur.com/1WPXiig.jpg)
 
