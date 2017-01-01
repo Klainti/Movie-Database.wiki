@@ -64,27 +64,23 @@ our PostgreSQL code and Microsoft Access.
 
 `Just for clarification: 
 
-  `System DSN---> for all users in the _same machine_
+  `**System** DSN---> for all users in the _same machine_
 
-  `File DSN ---> for *anyone* that has the (.dsn) file
+  `**File** DSN ---> for *anyone* that has the (.dsn) file
+
+**CARE:You do not have to do anything of the below, you can use our .dsn file**:
+
+However, if you want to create your own .dsn for your own database, here are the steps:
 
  ## Steps to create a File DSN:
 
-    1. [We will follow this guide,but instead of System DSN,we will choose File DSN](https://astuntech.atlassian.net/wiki/display/ISHAREHELP/Connect+Microsoft+Access+to+PostgreSQL)
+* [Follow this but for FILE DSN instead of System](https://astuntech.atlassian.net/wiki/display/ISHAREHELP/Connect+Microsoft+Access+to+PostgreSQL)
 
-    2. Jump to File DSN
-![http://i.imgur.com/Cp23XZx.jpg](http://i.imgur.com/Cp23XZx.jpg)
+*  Go to this tab, search the .dsn file you want to use:
 
-    3. If movie_data_source does not appear, create one or take our (.dsn) file from the repo
-    OPTIONAL: If you want to create a SYSTEM DSN, you can use the following settings:
-           Data Source: use an appropriate name
-           Database: movie_database
-           Server: localhost
-           User Name: postgres
-           SSL Mode: disable
-           Port: 5432
-           (Just like when you register a server from pgAdmin!)
+ ![http://i.imgur.com/Cp23XZx.jpg](http://i.imgur.com/Cp23XZx.jpg)
 
+    
 #Microsoft Access
 
     1. Use (.accdb) Microsoft Access files from the repo or create new .accdb(blank database) files on your own!
@@ -93,9 +89,9 @@ our PostgreSQL code and Microsoft Access.
     3. Choose the 2nd option
 ![http://i.imgur.com/ivMCrhm.jpg](http://i.imgur.com/ivMCrhm.jpg)
 
-    4. Link it with the (.dsn) Data Source File DSN from above and you are done
+    4. Link it with the (.dsn) Data Source File DSN you want to use from above and you are done.In our case, it is:
 
 ![http://i.imgur.com/1WPXiig.jpg](http://i.imgur.com/1WPXiig.jpg)
 
-#Database is all done, you can view/edit it now :)
+#Congratulations!!!You can now view/edit the database.Everything is done.
 
