@@ -23,6 +23,8 @@
 
 *    You just created a database!Done!
 
+(You can create a database in pgAdmin too, depends on your download versions)
+
 #Add a server to pgAdmin
     1. Start->Search for pgAdmin -> Run it
     2. In pgAdmin window select File->Add server...
