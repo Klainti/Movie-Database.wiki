@@ -54,7 +54,7 @@ our PostgreSQL code and Microsoft Access.
 
  ## Steps to create a File DSN:
 
-    1. [Follow this guide to install and create System DSN]
+    1. [We will follow this guide(but instead of System DSN, we will choose File DSN)]
 (https://astuntech.atlassian.net/wiki/display/ISHAREHELP/Connect+Microsoft+Access+to+PostgreSQL)
 
     2. ![Jump to File DSN]
