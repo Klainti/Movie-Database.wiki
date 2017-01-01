@@ -46,8 +46,11 @@
 An ODBC Driver is something like a pre-agreed set of functions that makes the linking between 
 our PostgreSQL code and Microsoft Access.
 
-`Just for clarification: System DSN---> for all users in the same machine
-                         File DSN ---> for *anyone* that has the (.dsn) file
+`Just for clarification: 
+
+  `System DSN---> for all users in the _same machine_
+
+  `File DSN ---> for *anyone* that has the (.dsn) file
 
  ## Steps to create a File DSN:
 
