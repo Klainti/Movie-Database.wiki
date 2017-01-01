@@ -31,14 +31,15 @@
     3. ![Add Name and Host] 
 ![http://i.imgur.com/5DZ8fnQ.jpg](http://i.imgur.com/5DZ8fnQ.jpg)
 
-    4. ![Till now you should something like that]
+    4. ![Till now you should something like that up left in pgAdmin]
 ![http://i.imgur.com/N0eSxIm.jpg](http://i.imgur.com/N0eSxIm.jpg)
 
 #Time to create the tables!
     1. Expand localhost->Databases->Select movie_database->Right click->Create script
-    2. You just open SQLeditor,so open create_table_query.sql from our repo
+    2. You just open SQLeditor, so open create_table_query.sql from our repo
     3. ![Execute]
 ![http://i.imgur.com/6AM92ej.jpg](http://i.imgur.com/6AM92ej.jpg)
+
     4. Start to believe in God if execution worked properly.
 
 #ODBC Driver
