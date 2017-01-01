@@ -10,6 +10,10 @@
 
  ![http://i.imgur.com/1QLZqbf.jpg](http://i.imgur.com/1QLZqbf.jpg)
 
+(If PostgreSQL application does not include pgAdmin as a component,
+
+ you should search and download it manually. 'pgAdmin v4' will work too)
+
 #Create movie_database!
  *  Start->Search for _PSQL_
 
