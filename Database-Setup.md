@@ -93,5 +93,5 @@ However, if you want to create your own .dsn for your own database, here are the
 
 ![http://i.imgur.com/1WPXiig.jpg](http://i.imgur.com/1WPXiig.jpg)
 
-#Congratulations!!!You can now view/edit the database.Everything is done.
+#Congratulations!You can now view/edit the database.Everything is done.
 
