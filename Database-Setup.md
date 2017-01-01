@@ -1,4 +1,21 @@
-                                  **Welcome to the wiki for our Movie-Database**
+                                  **Wiki/Tutorial for our Movie-Database**
+
+#Creators:
+* _**Eleftherios P. Loukas**_ @[eloukas](https://github.com/eloukas)
+* _**Klainti Bodurri**_ @[klainti](https://github.com/klainti)
+
+#Summary:
+ In the following steps, we are going to need:
+
+1.  **PostgreSQL** (_and pgAdmin_)
+
+2.  **ODBC Drivers** (_x32/64 if you have x32/64 MS Access_)
+
+3.  **Microsoft Access**
+
+_**Disclaimer**_: Options and pictures shown may vary due to different versions of each local machine.
+
+
 
 #Install PostgreSQL:
  
@@ -31,7 +48,7 @@
     3. ![Add Name and Host] 
 ![http://i.imgur.com/5DZ8fnQ.jpg](http://i.imgur.com/5DZ8fnQ.jpg)
 
-    4. ![Till now you should something like that up left in pgAdmin]
+    4. ![Now, you should see something like that up left in pgAdmin]
 ![http://i.imgur.com/N0eSxIm.jpg](http://i.imgur.com/N0eSxIm.jpg)
 
 #Time to create the tables!
@@ -42,8 +59,8 @@
 
     4. Start to believe in God if execution worked properly.
 
-#ODBC Driver
-An ODBC Driver is something like a pre-agreed set of functions that makes the linking between 
+#ODBC Drivers
+ODBC Drivers is something like a pre-agreed set of functions that makes the linking between 
 our PostgreSQL code and Microsoft Access.
 
 `Just for clarification: 
