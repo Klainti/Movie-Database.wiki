@@ -91,7 +91,7 @@ However, if you want to create your own .dsn for your own database, here are the
 
     4. Link it with the (.dsn) Data Source File DSN you want to use from above and you are done.In our case, it is:
 
-![http://i.imgur.com/1WPXiig.jpg](http://i.imgur.com/1WPXiig.jpg)
+![http://i.imgur.com/evfh2K2.jpg](http://i.imgur.com/evfh2K2.jpg)
 
 #Congratulations!You can now view/edit the database.Everything is done.
 
