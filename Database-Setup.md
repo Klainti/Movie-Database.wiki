@@ -75,7 +75,7 @@ our PostgreSQL code and Microsoft Access.
 (https://astuntech.atlassian.net/wiki/display/ISHAREHELP/Connect+Microsoft+Access+to+PostgreSQL)
 
     2. ![Jump to File DSN]
-![http://i.imgur.com/6AM92ej.jpg](http://i.imgur.com/6AM92ej.jpg)
+![http://i.imgur.com/Cp23XZx.jpg](http://i.imgur.com/Cp23XZx.jpg)
 
     3. If movie_data_source does not appear, create one or take our (.dsn) file from the repo
     OPTIONAL: If you want to create a SYSTEM DSN, you can use the following settings:
