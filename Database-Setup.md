@@ -68,13 +68,13 @@ our PostgreSQL code and Microsoft Access.
 
   `**File** DSN ---> for *anyone* that has the (.dsn) file
 
-**CARE:You do not have to do anything of the below, you can use our .dsn file**:
+**CARE:You do not have to do anything of the below, you can use OUR .dsn file**:
 
-However, if you want to create your own .dsn for your own database, here are the steps:
+HOWEVER, if you want to create your own .dsn for your own database, here are the steps:
 
  ## Steps to create a File DSN:
 
-* [Follow this but for FILE DSN instead of System](https://astuntech.atlassian.net/wiki/display/ISHAREHELP/Connect+Microsoft+Access+to+PostgreSQL)
+* [Follow THIS but for FILE DSN instead of System](https://astuntech.atlassian.net/wiki/display/ISHAREHELP/Connect+Microsoft+Access+to+PostgreSQL)
 
 *  Go to this tab, search the .dsn file you want to use:
 
